@@ -19,6 +19,6 @@
     "uav",
     "aviation"
   ],
-  "logo": "assets/logo.png",
+  "logo": "assets/logo-plate.svg",
   "mcpServers": "./.mcp.json"
 }
