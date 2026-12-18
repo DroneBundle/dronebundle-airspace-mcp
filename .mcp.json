@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "dronebundle-airspace": { "type": "http", "url": "https://api.dronebundle.com/v1/airspace/mcp" }
+  }
+}

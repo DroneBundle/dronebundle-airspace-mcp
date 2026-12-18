@@ -1,0 +1,10 @@
+{
+  "name": "dronebundle-airspace",
+  "version": "1.0.1",
+  "description": "Can I fly my drone here? Free airspace check for the US, UK, Europe, Japan, Australia and more.",
+  "mcpServers": {
+    "dronebundle-airspace": {
+      "httpUrl": "https://api.dronebundle.com/v1/airspace/mcp"
+    }
+  }
+}
