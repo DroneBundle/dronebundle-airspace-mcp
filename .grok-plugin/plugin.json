@@ -1,0 +1,14 @@
+{
+  "name": "dronebundle-airspace",
+  "version": "1.0.1",
+  "description": "DroneBundle Airspace for Grok Build via the hosted MCP server at api.dronebundle.com. Ask whether a drone can fly at a place in the US, the UK, Europe, Japan, Australia and more, and get the verdict, altitude limit, zones, permission to ask for (such as LAANC) and a map link. Free, no sign-in.",
+  "author": {
+    "name": "DroneBundle",
+    "url": "https://dronebundle.com"
+  },
+  "homepage": "https://dronebundle.com/drone-airspace-map",
+  "repository": "https://github.com/DroneBundle/dronebundle-airspace-mcp",
+  "license": "MIT",
+  "keywords": ["dronebundle airspace", "dronebundle no-fly zone", "dronebundle airspace map", "dronebundle laanc"],
+  "logo": "assets/logo-plate.svg"
+}
