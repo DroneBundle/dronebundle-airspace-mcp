@@ -1,6 +1,6 @@
 # DroneBundle Airspace MCP Server
 
-Can I fly my drone here? A free, remote MCP server that lets Claude, ChatGPT, Gemini, Cursor or any AI assistant check whether a drone can fly at a place. It covers the US, the UK, Japan, Taiwan, Australia, New Zealand and 21 European countries.
+Can I fly my drone here? A free, remote MCP server that lets Claude, ChatGPT, Gemini, Cursor or any AI assistant check whether a drone can fly at a place. It covers drone zones in the US, the UK, Japan, Taiwan, Australia, New Zealand and 21 European countries, live NOTAMs in over 100 more countries, and fires seen by satellite anywhere in the world.
 
 No account, API key or sign-in. Add the URL to your assistant and ask.
 
@@ -92,7 +92,14 @@ curl -X POST https://api.dronebundle.com/v1/airspace/mcp \
 
 ## Countries
 
-United States, United Kingdom, Japan, Taiwan, Australia, New Zealand, and 21 European countries. A spot outside these comes back as not covered, so the assistant can say so.
+Drone zones from official sources: United States, United Kingdom, Japan, Taiwan, Australia, New Zealand, and 21 European countries.
+
+- **NOTAMs** in over 100 more countries, including Italy, Canada, Brazil, India and South Korea: temporary restricted areas, other drone operations, fireworks, cranes and more. Where only NOTAMs are covered, the answer is never "clear".
+- **National parks** in Canada, Italy, Chile, Argentina and South Africa, with each country's rule for flying in them.
+- **Airports and heliports** nearby, almost everywhere.
+- **Fires** seen by NASA satellites in the last 24 hours, anywhere in the world.
+
+A spot with none of these comes back as not covered, so the assistant can say so.
 
 ## Important
 
