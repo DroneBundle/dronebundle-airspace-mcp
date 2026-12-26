@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "dronebundle-airspace",
+  "displayName": "DroneBundle Airspace",
+  "version": "1.0.1",
+  "description": "Can I fly my drone here? Check a place for no-fly zones, altitude limits, LAANC, TFRs and nearby airports in the US, UK, Europe, Japan, Australia and more.",
+  "author": {
+    "name": "DroneBundle",
+    "email": "contact@dronebundle.com",
+    "url": "https://dronebundle.com"
+  },
+  "homepage": "https://dronebundle.com/drone-airspace-map",
+  "repository": "https://github.com/DroneBundle/dronebundle-airspace-mcp",
+  "license": "MIT",
+  "keywords": [
+    "drones",
+    "airspace",
+    "no-fly zones",
+    "laanc",
+    "tfr",
+    "faa",
+    "easa",
+    "uav",
+    "aviation",
+    "maps"
+  ],
+  "logo": "assets/logo-plate.png",
+  "suggestedPrompts": [
+    "Can I fly my drone at Golden Gate Park tomorrow at 10am?",
+    "What is the altitude limit for drones at 40.7128, -74.0060?",
+    "Is there a no-fly zone near Lake Geneva in Switzerland?"
+  ]
+}

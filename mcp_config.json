@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "zones": {
+      "serverUrl": "https://api.dronebundle.com/v1/airspace/mcp"
+    }
+  }
+}
