@@ -90,6 +90,10 @@ curl -X POST https://api.dronebundle.com/v1/airspace/mcp \
   -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"check_airspace","arguments":{"place":"Eiffel Tower, Paris"}}}'
 ```
 
+## What is sent
+
+Your assistant sends the place or coordinates, and the time if you give one, to `api.dronebundle.com`. No DroneBundle code runs on your computer.
+
 ## Countries
 
 Drone zones from official sources: United States, United Kingdom, Japan, Taiwan, Australia, New Zealand, and 21 European countries.

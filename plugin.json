@@ -1,0 +1,35 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "dronebundle-airspace",
+  "version": "1.0.1",
+  "description": "Can I fly my drone here? Free airspace check for the US, UK, Europe, Japan, Australia and more.",
+  "author": {
+    "name": "DroneBundle",
+    "email": "contact@dronebundle.com",
+    "url": "https://dronebundle.com"
+  },
+  "homepage": "https://dronebundle.com/drone-airspace-map",
+  "repository": "https://github.com/DroneBundle/dronebundle-airspace-mcp",
+  "license": "MIT",
+  "keywords": [
+    "drones",
+    "airspace",
+    "no-fly zones",
+    "laanc",
+    "tfr",
+    "faa",
+    "easa",
+    "uav",
+    "aviation",
+    "maps"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "dronebundle-airspace": {
+          "trust": "untrusted"
+        }
+      }
+    }
+  }
+}
